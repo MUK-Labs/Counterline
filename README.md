@@ -1,4 +1,4 @@
-# [Counterline](https://adrianartacho.github.io/Counterline/)
+# [Counterline](https://muk-labs.github.io/Counterline/)
 
 An Android-friendly web prototype for learning a cantus firmus, singing a second part, and viewing the live interval. No backend, account, audio upload, or npm dependencies.
 
@@ -13,6 +13,10 @@ An Android-friendly web prototype for learning a cantus firmus, singing a second
 The sound demo runs synthesized two-voice audio through the actual detector without microphone access. It is not evidence of accuracy on real choirs.
 
 **Live choir** uses the learned cantus as a guide while measuring both parts live. Begin at the start of the learned phrase. Restart the guide if it loses its place. This mode and phone-speaker playback are experimental.
+
+## Recordings from the original site
+
+Open the [original library](https://adrianartacho.github.io/Counterline/app/recordings.html) in the same browser and on the same device you used to record. Select each cantus and choose **↓ WAV**. In the [MUK-Labs practice room](https://muk-labs.github.io/Counterline/app/), use **↑ Import audio** to load the files. Recordings and preferences stay local to each site. If you installed the original app, install the MUK-Labs version for offline use.
 
 ## Android
 
